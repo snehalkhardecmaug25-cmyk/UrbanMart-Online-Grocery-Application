@@ -1,0 +1,10 @@
+cd urbanmart
+cd frontend
+npm install
+npm start
+
+
+cd urbanmart
+cd server
+npm install
+npm start
